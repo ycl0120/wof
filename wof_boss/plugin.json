@@ -1,0 +1,10 @@
+{
+  "plugin": {
+    "name": "wof_boss",
+    "description": "Warriors of Fate All-Stage Boss Controller (Stage 1-9, 11 Bosses, MAME P1-P10 / Joystick Support)",
+    "version": "0.2.0",
+    "author": "wof_boss",
+    "type": "plugin",
+    "start": "false"
+  }
+}

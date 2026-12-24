@@ -1,0 +1,23 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# MAME runtime / save states / ROMs (NEVER commit copyrighted ROMs)
+*.zip
+*.7z
+*.sta
+*.cfg
+*.nv
+*.hi
+*.inp
+*.avi
+*.mkv
+roms/
+sta/
+nvram/
+cfg/
+snap/
